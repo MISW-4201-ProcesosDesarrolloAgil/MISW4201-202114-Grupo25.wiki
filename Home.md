@@ -4,7 +4,7 @@
 
 | Nombre | Correo|
 | --- | --- |
-| Andrés Cendales |  |
+| Andrés Cendales | andres01660@gmail.com |
 | Jhon Jairo Moreno | j.morenot@uniandes.edu.co |
 | Anderson Santamaria | as.santamaria@uniandes.edu.co  |
 | Juan Sebastian Vanegas | j.vanegaso@uniandes.edu.co |
