@@ -4,6 +4,9 @@
 #### Documentación para Usuarios
 * [Canvas de Equipo](Canvas-de-Equipo)
 ----------
+#### Requerimientos
+* [Canvas de Equipo](Canvas-de-Equipo)
+----------
 #### Seguimiento y Control
 * [Canvas de Equipo](Canvas-de-Equipo)
 ----------
