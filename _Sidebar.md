@@ -1,4 +1,4 @@
-#### Seguimiento y control
+#### Seguimiento y Control
 * [Canvas de Equipo](Canvas-de-Equipo)
 ----------
 #### Documento de Arquitectura
