@@ -23,6 +23,23 @@
 ----------
 #### Seguimiento y Control
 * [Canvas de Equipo](Canvas-de-Equipo)
+##### Sprint 1
+* [Sprint review](Sprint-review)
+* [Sprint retrospective](Sprint-retrospective)
+* [Daily meeting](Daily-meeting)
+* [Burndown](Burndown)
+* [Informes de control](Informes-de-control)
+* [Gestión de cambios](Gestión-de-cambios)
+##### Sprint 2
+* [Sprint review](Sprint-review)
+* [Sprint retrospective](Sprint-retrospective)
+* [Daily meeting](Daily-meeting)
+* [Burndown](Burndown)
+* [Informes de control](Informes-de-control)
+* [Gestión de cambios](Gestión-de-cambios)
+
+Sprint retrospective, Daily Meeting, Burndown, Canvas, informes de control, gestión de cambios
+
 ----------
 #### Visión del Proyecto
 * [User History Map](User-History-Map)
