@@ -10,6 +10,9 @@
 * [Material de entrenamiento](Material-de-entrenamiento)
 ----------
 #### Requerimientos
+### Sprint 1
+* [Canvas de Equipo](Canvas-de-Equipo)
+### Sprint 2
 * [Canvas de Equipo](Canvas-de-Equipo)
 ----------
 #### Seguimiento y Control
