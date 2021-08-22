@@ -4,6 +4,10 @@
 * [Requerimientos de alto nivel](Requerimientos-de-alto-nivel)
 ----------
 #### Documentación para Usuarios
+* [Canvas de ](Canvas-de-Equipo)
+* [Canvas de Equipo](Canvas-de-Equipo)
+* [Canvas de Equipo](Canvas-de-Equipo)
+* [Canvas de Equipo](Canvas-de-Equipo)
 * [Canvas de Equipo](Canvas-de-Equipo)
 ----------
 #### Requerimientos
