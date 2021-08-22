@@ -1,7 +1,7 @@
 #### Seguimiento y Control
 * [Canvas de Equipo](Canvas-de-Equipo)
 ----------
-#### Documento de Arquitectura
+#### Arquitectura del Sistema
 * [Documento de Arquitectura](Documento-de-Arquitectura)
 ----------
 #### Flujo de Trabajo
