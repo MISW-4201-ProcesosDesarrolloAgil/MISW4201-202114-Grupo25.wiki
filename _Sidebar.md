@@ -14,7 +14,7 @@
 * [Historias de usuario](Historias-de-usuario)
 * [Definición de reglas de negocio](Definición-de-reglas-de-negocio)
 * [Mockups](Mockups)
-* [Algunos casos prototipos](Algunos-casos-prototipos)
+* [Casos prototipos](Casos-prototipos)
 ##### Sprint 2
 * [Historias de usuario](Historias-de-usuario)
 * [Definición de reglas de negocio](Definición-de-reglas-de-negocio)
@@ -23,9 +23,6 @@
 ----------
 #### Seguimiento y Control
 * [Canvas de Equipo](Canvas-de-Equipo)
-----------
-#### Flujo de Trabajo
-* [Flujo de Trabajo](Flujo-de-Trabajo)
 ----------
 #### Visión del Proyecto
 * [User History Map](User-History-Map)
