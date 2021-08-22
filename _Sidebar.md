@@ -1,5 +1,7 @@
 #### Arquitectura del Sistema
-* [Documento de Arquitectura](Documento-de-Arquitectura)
+* [Arquitectura técnica](Arquitectura-técnica)
+* [Arquitectura de negocio](Arquitectura-de-negocio)
+* [Requerimientos de alto nivel](Requerimientos-de-alto-nivel)
 ----------
 #### Documentación para Usuarios
 * [Canvas de Equipo](Canvas-de-Equipo)
