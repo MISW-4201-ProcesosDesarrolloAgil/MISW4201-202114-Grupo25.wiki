@@ -40,5 +40,5 @@
 ----------
 #### Visión del Proyecto
 * [Visual story map](Visual-story-map)
-* [Project vision](Project vision)
+* [Project vision](Project-vision)
 
