@@ -37,9 +37,6 @@
 * [Burndown](Burndown)
 * [Informes de control](Informes-de-control)
 * [Gestión de cambios](Gestión-de-cambios)
-
-Sprint retrospective, Daily Meeting, Burndown, Canvas, informes de control, gestión de cambios
-
 ----------
 #### Visión del Proyecto
 * [User History Map](User-History-Map)
