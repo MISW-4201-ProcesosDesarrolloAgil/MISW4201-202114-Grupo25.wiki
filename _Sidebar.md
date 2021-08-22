@@ -39,4 +39,6 @@
 * [Gestión de cambios](Gestión-de-cambios)
 ----------
 #### Visión del Proyecto
-* [User History Map](User-History-Map)
+* [Visual story map](Visual-story-map)
+* [Project vision](Project vision)
+
