@@ -11,9 +11,15 @@
 ----------
 #### Requerimientos
 ##### Sprint 1
-* [Canvas de Equipo](Canvas-de-Equipo)
+* [Historias de usuario](Historias-de-usuario)
+* [Definición de reglas de negocio](Definición-de-reglas-de-negocio)
+* [Mockups](Mockups)
+* [Algunos casos prototipos](Algunos-casos-prototipos)
 ##### Sprint 2
-* [Canvas de Equipo](Canvas-de-Equipo)
+* [Historias de usuario](Historias-de-usuario)
+* [Definición de reglas de negocio](Definición-de-reglas-de-negocio)
+* [Mockups](Mockups)
+* [Algunos casos prototipos](Algunos-casos-prototipos)
 ----------
 #### Seguimiento y Control
 * [Canvas de Equipo](Canvas-de-Equipo)
