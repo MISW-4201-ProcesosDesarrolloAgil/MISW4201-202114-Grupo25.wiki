@@ -1,4 +1,4 @@
-## GitFlow base
+## GitFlow
 
 ### Flujo
 
