@@ -2,14 +2,19 @@
 
 ### Flujo
 
+
+
+***
 ![Flujo de trabajo](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo25/blob/main/wiki-images/gitflow.png)
 
+---
 ### Repositorios
 
 | Nombre | Ubicación (url/directorio) | Propósito | 
 |------------------------|--------------|-----------------|
 |MISW4201-202114-Grupo25 | https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo25 | Repositorio principal del proyecto que contiene las funcionalidades del proyecto IONIC. | 
 
+---
 ### Ramas
 
 | Nombre rama | Propósito | 
@@ -20,6 +25,7 @@
 |develop | Rama que contiene los feature a incluir en un próximo reléase que se enviara a Master. |
 |feature/nombre_funcionalidad | Rama que es copia exacta del contenido de develop. El propósito de las feature es desarrollar nuevas funcionalidades del proyecto en un ambiente controlado, de forma tal de que una vez esté listo para agregarse a una futura versión, se agregue a develop. | 
 
+---
 ### Acuerdos
 
 | Acción | Quién | Cuándo | Dónde |
