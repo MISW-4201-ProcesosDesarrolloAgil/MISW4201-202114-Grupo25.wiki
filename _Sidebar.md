@@ -4,6 +4,7 @@
 * [Requerimientos de alto nivel](Requerimientos-de-alto-nivel)
 ----------
 #### Documentación para Usuarios
+* [Flujo de trabajo](Flujo-de-trabajo)
 * [Manuales de referencia](Manuales-de-referencia)
 * [Manuales de usuario](Manuales-de-usuario)
 * [Manuales de instalación y configuración](Manuales-de-instalación-y-configuración)
