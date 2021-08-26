@@ -1,6 +1,6 @@
 **Backlog:**
 
-[https://cepacolombia.atlassian.net/jira/software/projects/IC/boards/1/backlog](Backlog JIRA)
+https://cepacolombia.atlassian.net/jira/software/projects/IC/boards/1/backlog
 
 
 ***
