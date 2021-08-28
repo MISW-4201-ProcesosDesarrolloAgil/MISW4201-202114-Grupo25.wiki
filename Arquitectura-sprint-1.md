@@ -36,7 +36,7 @@ Para más información revisar los siguientes enlaces:
 ![IONIC-contexto](https://user-images.githubusercontent.com/78830247/131231336-aa3f51c3-7990-4304-b5c4-501ffacebc87.png)
 
 ## Vista funcional
-![IONIC-funcional](https://user-images.githubusercontent.com/78830247/131231324-89fbd434-67d9-45e6-96c9-6e09180512fc.jpg)
+![IONIC-funcional](https://user-images.githubusercontent.com/78830247/131233263-336f222b-4881-458f-bd56-0bce7e6dd4e2.jpg)
 
 ## Vista de información
 ![IONIC-información](https://user-images.githubusercontent.com/78830247/131231314-c8999f6f-8f3a-4eaa-8e76-158156264a75.jpg)
@@ -45,11 +45,9 @@ Para más información revisar los siguientes enlaces:
 ![IONIC-despliegue](https://user-images.githubusercontent.com/78830247/131231321-94d00568-b64b-404a-9561-35b03b5ddd58.jpg)
 
 ## Diagrama de flujo de interfaces gráficas de usuario
-![IONIC-flujo](https://user-images.githubusercontent.com/78830247/131231319-2062ccf3-4da0-4ced-b50e-a44238a940d6.jpg)
+![IONIC-flujo](https://user-images.githubusercontent.com/78830247/131233187-1708187d-3fc3-4955-a4fc-b4c7410bbb56.jpg)
 
 ## Control de cambios
-
-
 |||
 |-|-|
 |**ID**|C1|
