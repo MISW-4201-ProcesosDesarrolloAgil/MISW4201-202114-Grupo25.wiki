@@ -1,7 +1,10 @@
 #### Arquitectura del Sistema
-* [Arquitectura técnica](Arquitectura-técnica)
 * [Arquitectura de negocio](Arquitectura-de-negocio)
 * [Requerimientos de alto nivel](Requerimientos-de-alto-nivel)
+##### Arquitectura técnica
+* [Arquitectura inicial](Arquitectura-inicial)
+* [Arquitectura Sprint 1](Arquitectura-sprint-1)
+* [Arquitectura Sprint 2](Arquitectura-sprint-2)
 ----------
 #### Documentación para Usuarios
 * [Flujo de trabajo](Flujo-de-trabajo)
