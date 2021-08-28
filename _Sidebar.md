@@ -2,7 +2,7 @@
 * [Arquitectura de negocio](Arquitectura-de-negocio)
 * [Requerimientos de alto nivel](Requerimientos-de-alto-nivel)
 ##### Arquitectura técnica
-* [Arquitectura inicial](Arquitectura-inicial)
+* [Arquitectura inicial](https://d3c33hcgiwev3.cloudfront.net/qlNPXrS7RYKTT160u_WCEg_9a6ca3082f2548cf9c84f7a37f4dfaf1_MISW-DA-ArquitecturaReferencia.pdf?Expires=1630195200&Signature=SgdoojeC87q4XrfGYDGFN-20r9JvmS1czbULYVC4IL9tBd1YQM1Xwdtddg4NM~7Str~zZT8KktqsfzXz47WTgcSddgAsQ4obGx8JNQJcSfspW1YQixgFzgeulqbpFEh4fywNQZ5ogLa5a6lLwlGcVgNgoUo~kFQ7ubo9z3-Ckt0_&Key-Pair-Id=APKAJLTNE6QMUY6HBC5A)
 * [Arquitectura Sprint 1](Arquitectura-sprint-1)
 * [Arquitectura Sprint 2](Arquitectura-sprint-2)
 ----------
