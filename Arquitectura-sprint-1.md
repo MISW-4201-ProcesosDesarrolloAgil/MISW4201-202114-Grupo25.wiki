@@ -39,7 +39,7 @@ Para más información revisar los siguientes enlaces:
 ![IONIC-funcional](https://user-images.githubusercontent.com/78830247/131233263-336f222b-4881-458f-bd56-0bce7e6dd4e2.jpg)
 
 ## Vista de información
-![IONIC-información](https://user-images.githubusercontent.com/78830247/131231314-c8999f6f-8f3a-4eaa-8e76-158156264a75.jpg)
+![IONIC-información](https://user-images.githubusercontent.com/78830247/131234681-95f89eef-8613-4583-9c10-e24c6f10cf4e.jpg)
 
 ## Vista de despliegue
 ![IONIC-despliegue](https://user-images.githubusercontent.com/78830247/131231321-94d00568-b64b-404a-9561-35b03b5ddd58.jpg)
