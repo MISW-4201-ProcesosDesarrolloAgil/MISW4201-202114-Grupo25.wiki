@@ -54,6 +54,16 @@ https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo25/wi
 https://docs.google.com/spreadsheets/d/1Dlo2By-qmLglrBmIkMiIDocusEQuO1eY/edit?usp=sharing&ouid=113645636356301231957&rtpof=true&sd=true
 _Nota: Si tiene problemas para descargar este archivo, por favor comunicarse con el equipo para enviar una copia_
 
+Evidencia del Cálculo de velocidad:
+
+https://drive.google.com/file/d/1R72Bwf6L0suYBeFCgg0G0_Y8O7z5CgzB/view?usp=sharing
+
+_Nota: Si tiene problemas para descargar este archivo, por favor comunicarse con el equipo para enviar una copia_
+
+
+***
+
+
 **Identificación de Riesgos:**
 
 https://docs.google.com/spreadsheets/d/1ebparBKjyEzRRKHh6yQJUfUH5sRdwJ7n/edit?usp=sharing&ouid=113645636356301231957&rtpof=true&sd=true
