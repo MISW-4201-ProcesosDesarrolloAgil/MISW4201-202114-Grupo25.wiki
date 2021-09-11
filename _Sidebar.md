@@ -28,6 +28,7 @@
 #### Seguimiento y Control
 * [Canvas de Equipo](Canvas-de-Equipo)
 * [Jira del Equipo](Jira-de-Equipo)
+* [Definition of Done](dod)
 ##### Sprint 1
 * [Sprint review](Sprint-review)
 * [Sprint retrospective](Sprint-retrospective)
