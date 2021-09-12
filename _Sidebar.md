@@ -12,6 +12,7 @@
 * [Manuales de usuario](Manuales-de-usuario)
 * [Manuales de instalación y configuración](Manuales-de-instalación-y-configuración)
 * [Material de entrenamiento](Material-de-entrenamiento)
+* [Documentacion IONIC API](Documentacion-ionic-api)
 ----------
 #### Requerimientos
 ##### Sprint 1
