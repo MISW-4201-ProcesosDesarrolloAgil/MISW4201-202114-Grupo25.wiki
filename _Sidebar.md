@@ -12,7 +12,7 @@
 * [Manuales de usuario](Manuales-de-usuario)
 * [Manuales de instalación y configuración](Manuales-de-instalación-y-configuración)
 * [Material de entrenamiento](Material-de-entrenamiento)
-* [Documentacion IONIC API](https://documenter.getpostman.com/view/14237250/U16kqkBH)
+* [Documentacion IONIC API](https://documenter.getpostman.com/view/17477086/U16krkFA)
 ----------
 #### Requerimientos
 ##### Sprint 1
