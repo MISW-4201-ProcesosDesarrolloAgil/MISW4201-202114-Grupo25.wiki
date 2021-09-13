@@ -34,7 +34,7 @@
 * [Sprint review](Sprint-review)
 * [Sprint retrospective](Sprint-retrospective)
 * [Daily meeting](Daily-meeting)
-* [Burndown](Burndown)
+* [Burndown & Registro de Tiempos](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo25/wiki/Burndown-y-Registro-de-Tiempos)
 * [Informes de control](Informes-de-control)
 * [Gestión de cambios](Gestión-de-cambios)
 * [Entrega Semana 1](entrega-sprint-1)
