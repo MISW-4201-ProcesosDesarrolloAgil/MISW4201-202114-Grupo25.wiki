@@ -22,7 +22,9 @@ https://ionic-grupo25-front.herokuapp.com/
 
 ***
 
-URL del ambiente de pruebas: 
+URL del ambiente de pruebas:
+
+https://ionic-grupo25-front-qa.herokuapp.com/ 
 
 
 ***
