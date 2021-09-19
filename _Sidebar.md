@@ -39,8 +39,8 @@
 * [Gestión de cambios](Gestión-de-cambios)
 * [Entrega Semana 1](entrega-sprint-1)
 ##### Sprint 2
-* [Daily Panning](planning-sprint-2)
-* [Daily meeting](Daily-meeting-sprint-2)
+* [Sprint Panning](planning-sprint-2)
+* [Daily meetings](Daily-meeting-sprint-2)
 * [Burndown](Burndown)
 * [Informes de control](Informes-de-control)
 * [Gestión de cambios](Gestión-de-cambios)
