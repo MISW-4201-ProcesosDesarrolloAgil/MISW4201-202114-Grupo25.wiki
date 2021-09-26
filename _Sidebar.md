@@ -46,6 +46,7 @@
 * [Gestión de cambios](Gestión-de-cambios)
 * [Sprint review](Sprint-review)
 * [Sprint retrospective](Sprint-retrospective)
+* [Bad Smells](https://docs.google.com/presentation/d/1c_Nmtn_SDEWOGyVvF0vcrEXXFmd6g3h8LvhvQxDMLK4/edit?usp=sharing)
 ----------
 #### Visión del Proyecto
 * [Visual story map](Visual-story-map)
