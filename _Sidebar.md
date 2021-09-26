@@ -44,6 +44,7 @@
 * [Burndown](Burndown)
 * [Informes de control](Informes-de-control)
 * [Gestión de cambios](Gestión-de-cambios)
+* [Presentación demostración](https://docs.google.com/presentation/d/1ktj3iTY6z6TM_y_xqkf6w3DWNQ15oeF0/edit#slide=id.p1)
 * [Sprint review](Sprint-review)
 * [Sprint retrospective - Sprint 2](Sprint-retrospective-2)
 * [Bad Smells](https://docs.google.com/presentation/d/1c_Nmtn_SDEWOGyVvF0vcrEXXFmd6g3h8LvhvQxDMLK4/edit?usp=sharing)
