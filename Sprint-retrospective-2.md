@@ -9,3 +9,7 @@ https://miro.com/app/board/o9J_lu1OHbE=/
 
 ## Presentación de la Retrospectiva:
 
+
+
+Nuevo enlace público: 
+https://docs.google.com/presentation/d/1KNVWfcR9_aYYqHho37TAZLV4m5zkW5PFtyyBOva0IOs/edit?usp=sharing
